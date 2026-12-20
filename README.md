@@ -4,9 +4,7 @@ A curated list of maps, data, apps and ID guides for **mushroom foraging in the 
 
 **Click a section to expand it.**
 
-<details><summary><b>⭐ Featured</b> — Tools I made for foraging</summary>
-
-*Made by me.*
+<details><summary><b>⭐ Featured</b> <sub>(created by me)</sub></summary>
 
 | Name | What it does |
 | :--- | :--- |
@@ -15,19 +13,21 @@ A curated list of maps, data, apps and ID guides for **mushroom foraging in the 
 
 </details>
 
-<details><summary><b>🚀 Start Here</b> — The handful of links most people need</summary>
+<details><summary><b>🚀 Start Here</b></summary>
 
-New to map-based foraging? These cover most of what you need:
-
-1. **[Gaia GPS](https://www.gaiagps.com/)** or **[CalTopo](https://caltopo.com/)** — offline maps and tracks in the field
-2. **[iNat Map](https://jumear.github.io/stirfry/iNat_map.html)** — see where a species has been found
-3. **[TreeMap](https://lcms-viewer.fs2c.usda.gov/treemap.html)** — find the host trees your mushroom grows with
-4. **[Open-Meteo Soil Temp](https://maps.open-meteo.com/?domain=ncep_nam_conus&variable=soil_temperature_10_to_40cm)** + **[NASA SPoRT Soil Moisture](https://weather.ndc.nasa.gov/sport/viewer/?dataset=lis_conus&product=rsoim0-100)** — is it warm and wet enough?
-5. **[PAD-US](https://www.arcgis.com/home/item.html?id=c91a5655a1be428daeb778888e60db24)** — check that you're allowed to be there
+| Name | What it's for |
+| :--- | :--- |
+| [Gaia GPS](https://www.gaiagps.com/) | Offline maps and tracks in the field |
+| [CalTopo](https://caltopo.com/) | Plan trips on detailed topo maps |
+| [iNat Map](https://jumear.github.io/stirfry/iNat_map.html) | See where a species has been found |
+| [TreeMap](https://lcms-viewer.fs2c.usda.gov/treemap.html) | Find the host trees your mushroom grows with |
+| [Open-Meteo Soil Temp](https://maps.open-meteo.com/?domain=ncep_nam_conus&variable=soil_temperature_10_to_40cm) | Is the soil warm enough? |
+| [NASA SPoRT Soil Moisture](https://weather.ndc.nasa.gov/sport/viewer/?dataset=lis_conus&product=rsoim0-100) | Is the soil wet enough? |
+| [PAD-US](https://www.arcgis.com/home/item.html?id=c91a5655a1be428daeb778888e60db24) | Check that you're allowed to be there |
 
 </details>
 
-<details><summary><b>🗺️ Maps & Navigation</b> — GPS apps, topo maps, terrain tools</summary>
+<details><summary><b>🗺️ Maps & Navigation</b></summary>
 
 | Name | What it's for |
 | :--- | :--- |
@@ -42,7 +42,7 @@ New to map-based foraging? These cover most of what you need:
 
 </details>
 
-<details><summary><b>🛰️ Satellite & Aerial Imagery</b> — Current and historical imagery</summary>
+<details><summary><b>🛰️ Satellite & Aerial Imagery</b></summary>
 
 | Name | What it's for |
 | :--- | :--- |
@@ -54,7 +54,7 @@ New to map-based foraging? These cover most of what you need:
 
 </details>
 
-<details><summary><b>🌲 Habitat & Vegetation</b> — Tree species, forest age, canopy, land cover</summary>
+<details><summary><b>🌲 Habitat & Vegetation</b></summary>
 
 | Name | What it's for |
 | :--- | :--- |
@@ -75,7 +75,7 @@ New to map-based foraging? These cover most of what you need:
 
 </details>
 
-<details><summary><b>🌧️ Weather, Soil & Season</b> — Soil temp & moisture, snow, mountain forecasts, spring timing</summary>
+<details><summary><b>🌧️ Weather, Soil & Season</b></summary>
 
 | Name | What it's for |
 | :--- | :--- |
@@ -90,7 +90,7 @@ New to map-based foraging? These cover most of what you need:
 
 </details>
 
-<details><summary><b>🔥 Fire & Disturbance</b> — Burn perimeters and severity</summary>
+<details><summary><b>🔥 Fire & Disturbance</b></summary>
 
 | Name | What it's for |
 | :--- | :--- |
@@ -106,7 +106,7 @@ New to map-based foraging? These cover most of what you need:
 
 </details>
 
-<details><summary><b>🪓 Logging & Land Use</b> — Timber harvests and forest practice permits</summary>
+<details><summary><b>🪓 Logging & Land Use</b></summary>
 
 | Name | What it's for |
 | :--- | :--- |
@@ -119,7 +119,7 @@ New to map-based foraging? These cover most of what you need:
 
 </details>
 
-<details><summary><b>🏛️ Land Access</b> — Land ownership, roads, wetlands</summary>
+<details><summary><b>🏛️ Land Access</b></summary>
 
 | Name | What it's for |
 | :--- | :--- |
@@ -136,7 +136,7 @@ New to map-based foraging? These cover most of what you need:
 
 </details>
 
-<details><summary><b>🍄 ID & Learning</b> — Identification guides and observation databases</summary>
+<details><summary><b>🍄 ID & Learning</b></summary>
 
 > ⚠️ Never eat a mushroom based on an app or website alone. Confirm with an expert or local mycological society.
 
@@ -158,7 +158,7 @@ New to map-based foraging? These cover most of what you need:
 
 </details>
 
-<details><summary><b>🔧 Tools</b> — File converters and data utilities</summary>
+<details><summary><b>🔧 Tools</b></summary>
 
 | Name | What it's for |
 | :--- | :--- |
@@ -169,7 +169,7 @@ New to map-based foraging? These cover most of what you need:
 
 </details>
 
-<details><summary><b>🧪 GIS Services (Advanced)</b> — Raw map servers for QGIS, ArcGIS, CalTopo custom layers</summary>
+<details><summary><b>🧪 GIS Services</b> <sub>(advanced)</sub></summary>
 
 | Name | What it's for |
 | :--- | :--- |
