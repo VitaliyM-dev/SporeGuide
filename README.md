@@ -33,14 +33,10 @@
 | :--- | :--- |
 | LANDFIRE| https://www.landfire.gov/ |
 | Forest Maturity | https://www.matureforests.org/forest-maturity-map |
-| TCC | https://data-usfs.hub.arcgis.com/datasets/usfs::tree-canopy-cover-tcc-science-standard-error-se-conterminous-united-states/about |
+| Tree Canopy Cover (TCC) | https://data-usfs.hub.arcgis.com/datasets/8f6ea42df79f4c4186239cbd42852f14/about |
 | TreeMap | https://lcms-viewer.fs2c.usda.gov/treemap.html |
 | LCMS| https://data.fs.usda.gov/geodata/rastergateway/LCMS/index.php |
 | LCMS Viewer | https://lcms-viewer.fs2c.usda.gov/ |
-| LCMS Fast Loss| https://data-usfs.hub.arcgis.com/datasets/usfs::landscape-change-monitoring-system-lcms-conterminous-united-states-most-recent-year-of-fast-loss-image-service/about |
-| LCMS Gain | https://data-usfs.hub.arcgis.com/datasets/usfs::landscape-change-monitoring-system-lcms-conterminous-united-states-most-recent-year-of-gain-image-service/about |
-| LCMS High Gain| https://data-usfs.hub.arcgis.com/datasets/usfs::landscape-change-monitoring-system-lcms-conterminous-united-states-year-of-highest-probability-of-gain-image-service/about |
-| LCMS Annual | https://data-usfs.hub.arcgis.com/datasets/usfs::landscape-change-monitoring-system-lcms-conterminous-united-states-annual-change/about |
 | USFS Tree Species | https://imagery.geoplatform.gov/iipp/rest/services/Vegetation/USFS_EDW_FIA_ForestAtlas_TreeSpecies_107/ImageServer |
 | Basal Area| https://imagery.geoplatform.gov/iipp/home/item.html?id=7659e518a3a74fcfb7d8a5878f1fa1c9 |
 | USFS Vegetation | https://imagery.geoplatform.gov/iipp/rest/services/Vegetation |
@@ -77,7 +73,6 @@
 | Open-Meteo Layer | https://github.com/open-meteo/weather-map-layer |
 | Open-Meteo | https://open-meteo.com/ |
 | NOAA Snow| https://www.nohrsc.noaa.gov/nsa/index.html?region=Northwest |
-| Soil Temps | https://grower.coopelev.com/dtn-weather/soil-temperatures/ |
 | ECMWF Soil | https://ag-wx.com/ECMWF/ECMWF_soilt_US.html |
 
 </details>
