@@ -2,30 +2,9 @@
 
 A curated list of maps, data, apps and ID guides for **mushroom foraging in the Pacific Northwest** — mostly free, mostly focused on Washington and Oregon.
 
-> 💡 **Tip:** GitHub always opens links in the same tab. To open one in a new tab, **Ctrl+click** (Windows/Linux), **⌘+click** (Mac), middle‑click, or long‑press on mobile.
+**Click a section to expand it.**
 
----
-
-## 📑 Contents
-
-| | Section | What you'll find |
-| :-: | :--- | :--- |
-| ⭐ | [Featured](#-featured) | Tools I made for foraging |
-| 🚀 | [Start Here](#-start-here) | The handful of links most people need |
-| 🗺️ | [Maps & Navigation](#️-maps--navigation) | GPS apps, topo maps, terrain tools |
-| 🛰️ | [Satellite & Aerial Imagery](#️-satellite--aerial-imagery) | Current and historical imagery |
-| 🌲 | [Habitat & Vegetation](#-habitat--vegetation) | Tree species, forest age, canopy, land cover |
-| 🌧️ | [Weather, Soil & Season](#️-weather-soil--season) | Soil temp & moisture, snow, mountain forecasts, spring timing |
-| 🔥 | [Fire & Disturbance](#-fire--disturbance) | Burn perimeters and severity (morel hunting) |
-| 🪓 | [Logging & Land Use](#-logging--land-use) | Timber harvests and forest practice permits |
-| 🏛️ | [Land Access](#️-land-access) | Who owns the land, roads, wetlands |
-| 🍄 | [ID & Learning](#-id--learning) | Identification guides and observation databases |
-| 🔧 | [Tools](#-tools) | File converters and data utilities |
-| 🧪 | [GIS Services (Advanced)](#-gis-services-advanced) | Raw map servers for GIS users |
-
----
-
-## ⭐ Featured
+<details><summary><b>⭐ Featured</b> — Tools I made for foraging</summary>
 
 *Made by me.*
 
@@ -34,9 +13,9 @@ A curated list of maps, data, apps and ID guides for **mushroom foraging in the 
 | [**SporeSpots**](https://play.google.com/store/apps/details?id=com.aistudio.hribspots.ykvzpx) `📱 Android` | Quickly save mushroom location, species and quantity while foraging — works offline |
 | [**iNatGPX**](https://github.com/VitaliyM-dev/iNatGPX) | Convert an iNaturalist observations CSV into a GPX file you can import into Gaia GPS for offline use |
 
----
+</details>
 
-## 🚀 Start Here
+<details><summary><b>🚀 Start Here</b> — The handful of links most people need</summary>
 
 New to map-based foraging? These cover most of what you need:
 
@@ -46,9 +25,9 @@ New to map-based foraging? These cover most of what you need:
 4. **[Open-Meteo Soil Temp](https://maps.open-meteo.com/?domain=ncep_nam_conus&variable=soil_temperature_10_to_40cm)** + **[NASA SPoRT Soil Moisture](https://weather.ndc.nasa.gov/sport/viewer/?dataset=lis_conus&product=rsoim0-100)** — is it warm and wet enough?
 5. **[PAD-US](https://www.arcgis.com/home/item.html?id=c91a5655a1be428daeb778888e60db24)** — check that you're allowed to be there
 
----
+</details>
 
-## 🗺️ Maps & Navigation
+<details><summary><b>🗺️ Maps & Navigation</b> — GPS apps, topo maps, terrain tools</summary>
 
 | Name | What it's for |
 | :--- | :--- |
@@ -61,21 +40,21 @@ New to map-based foraging? These cover most of what you need:
 | [GPS Visualizer](https://www.gpsvisualizer.com/) | Plot and convert GPS files |
 | [iNat Map](https://jumear.github.io/stirfry/iNat_map.html) | Map iNaturalist observations with filters |
 
----
+</details>
 
-## 🛰️ Satellite & Aerial Imagery
+<details><summary><b>🛰️ Satellite & Aerial Imagery</b> — Current and historical imagery</summary>
 
 | Name | What it's for |
 | :--- | :--- |
 | [NASA Worldview](https://worldview.earthdata.nasa.gov/) | Near-real-time satellite imagery |
 | [Esri World Imagery Wayback](https://livingatlas.arcgis.com/wayback) | Compare past versions of satellite imagery — spot clearcuts, burns and regrowth |
-| [Historic Aerials](https://play.google.com/store/apps/details?id=com.netr.HistoricaerialsMobile) `📱 Android` | Historical aerial photos and maps on your phone |
+| [Historic Aerials](https://www.historicaerials.com/viewer) | Historical aerial photos and topo maps going back decades |
 | [Geoplatform Imagery Gallery](https://imagery.geoplatform.gov/iipp/home/gallery.html?sortField=relevance&sortOrder=desc) | Browse federal imagery and raster layers |
 | [WA Lidar Hillshade](https://gis.dnr.wa.gov/site1/rest/services/Public_Geology/Lidar_Hillshade/MapServer) | High-resolution terrain relief for Washington |
 
----
+</details>
 
-## 🌲 Habitat & Vegetation
+<details><summary><b>🌲 Habitat & Vegetation</b> — Tree species, forest age, canopy, land cover</summary>
 
 | Name | What it's for |
 | :--- | :--- |
@@ -94,9 +73,9 @@ New to map-based foraging? These cover most of what you need:
 | [GFW Map — Washington](https://www.globalforestwatch.org/map/country/USA/48/) | GFW map zoomed to WA |
 | [Ecoregions](https://www.epa.gov/eco-research/level-iii-and-iv-ecoregions-continental-united-states) | EPA Level III & IV ecoregions |
 
----
+</details>
 
-## 🌧️ Weather, Soil & Season
+<details><summary><b>🌧️ Weather, Soil & Season</b> — Soil temp & moisture, snow, mountain forecasts, spring timing</summary>
 
 | Name | What it's for |
 | :--- | :--- |
@@ -109,9 +88,9 @@ New to map-based foraging? These cover most of what you need:
 | [Open-Meteo](https://open-meteo.com/) | Free weather forecasts and API |
 | [Open-Meteo Map Layer](https://github.com/open-meteo/weather-map-layer) | Open-Meteo weather layers for your own maps |
 
----
+</details>
 
-## 🔥 Fire & Disturbance
+<details><summary><b>🔥 Fire & Disturbance</b> — Burn perimeters and severity</summary>
 
 | Name | What it's for |
 | :--- | :--- |
@@ -125,9 +104,9 @@ New to map-based foraging? These cover most of what you need:
 | [Fire Retardant Avoidance — Aquatic](https://usfs.maps.arcgis.com/home/item.html?id=7b10436d68eb4ac7bad9079ccd82790c) | Areas where retardant is avoided near water |
 | [Fire Retardant Avoidance — Terrestrial](https://usfs.maps.arcgis.com/home/item.html?id=c073a140f455427c938ec18ddb5855ed) | Areas where retardant is avoided on land |
 
----
+</details>
 
-## 🪓 Logging & Land Use
+<details><summary><b>🪓 Logging & Land Use</b> — Timber harvests and forest practice permits</summary>
 
 | Name | What it's for |
 | :--- | :--- |
@@ -138,9 +117,9 @@ New to map-based foraging? These cover most of what you need:
 | [FPARS](https://fpamt.dnr.wa.gov/2d-view) | Forest Practices Application Review System map |
 | [Forest Practices Wetlands](https://data-wadnr.opendata.arcgis.com/datasets/wadnr::wetlands-forests-practices-regulation/about) | Wetlands under forest practice rules |
 
----
+</details>
 
-## 🏛️ Land Access
+<details><summary><b>🏛️ Land Access</b> — Land ownership, roads, wetlands</summary>
 
 | Name | What it's for |
 | :--- | :--- |
@@ -155,9 +134,9 @@ New to map-based foraging? These cover most of what you need:
 | [WA Geo Portal](https://geo.wa.gov/) | Washington state GIS data hub |
 | [USFS Geodata](https://data.fs.usda.gov/geodata/) | Forest Service GIS downloads |
 
----
+</details>
 
-## 🍄 ID & Learning
+<details><summary><b>🍄 ID & Learning</b> — Identification guides and observation databases</summary>
 
 > ⚠️ Never eat a mushroom based on an app or website alone. Confirm with an expert or local mycological society.
 
@@ -177,9 +156,9 @@ New to map-based foraging? These cover most of what you need:
 | [PNW Trees](https://treespnw.forestry.oregonstate.edu/) | Identify PNW trees (key for host species) |
 | [Trees PNW App](https://play.google.com/store/apps/details?id=com.cliff.treespnw) `📱 Android` | Tree ID app for the PNW |
 
----
+</details>
 
-## 🔧 Tools
+<details><summary><b>🔧 Tools</b> — File converters and data utilities</summary>
 
 | Name | What it's for |
 | :--- | :--- |
@@ -188,13 +167,9 @@ New to map-based foraging? These cover most of what you need:
 | [GPSFileDepot](https://www.gpsfiledepot.com/) | Free custom maps for GPS devices |
 | [stirfry](https://github.com/jumear/stirfry) | iNaturalist helper tools (source of iNat Map) |
 
----
+</details>
 
-## 🧪 GIS Services (Advanced)
-
-Raw map server directories — for use in QGIS, ArcGIS, CalTopo custom layers, etc.
-
-<details><summary><b>Show GIS service links</b></summary>
+<details><summary><b>🧪 GIS Services (Advanced)</b> — Raw map servers for QGIS, ArcGIS, CalTopo custom layers</summary>
 
 | Name | What it's for |
 | :--- | :--- |
